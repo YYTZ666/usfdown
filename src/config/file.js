@@ -1,5 +1,23 @@
 export const files = [
     { 
+        name: "USF0.8.3F",
+        description: "USF0.8.3F更新，修复了领地可能可以重叠创建的问题",
+        // 这里修复：补上缺失的 changelog 键名
+        changelog: [
+                 "修复了领地可能可以重叠创建的问题"
+                 
+        ],
+        contributors: [
+            "USF开发团队"
+        ],
+        supportVersions: ["1.21.120", "1.21.130", "26.x"],
+        releaseDate: "2026-11-29",
+        tags: ["测试版", "1.21"],
+        downloadLink: "/files/main/USF0.8.3F.zip",
+        feedbackLink: "https://github.com/YYTZ666/usfdown/issues/new/choose",
+        urgentUpdate: true
+    },
+    { 
         name: "USF0.8.2F",
         description: "USF0.8.2F更新，修复了商店系统的结构被删除后无法录入物品的问题",
         // 这里修复：补上缺失的 changelog 键名
