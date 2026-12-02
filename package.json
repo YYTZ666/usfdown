@@ -11,5 +11,7 @@
   },
   "dependencies": {
     "astro": "^4.0.0"
-  }
+  },
+  "license": "AGPL-3.0-or-later",
+  "author": "ZUY Studio (YYTZ) and the USF Community"
 }

@@ -1,4 +1,6 @@
 ---
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2024-2026 ZUY Studio (YYTZ) and the USF Community
 import { ViewTransitions } from 'astro:transitions';
 import '../assets/style.css';
 import fallbackData from '../../public/versions_temp.json';
@@ -321,6 +323,8 @@ const currentYear = new Date().getFullYear();
 
     <footer>
         2021-{currentYear} © ZUY Studio 及 USF开发团队 保留所有权利。
+        <br />
+        <a href="https://github.com/YYTZ666/usfdown" class="footer-source">本页以 AGPL-3.0 授权 · 查看源码</a>
     </footer>
 
     <script define:vars={{ versions }}>

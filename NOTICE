@@ -1,0 +1,28 @@
+usfdown
+Copyright (C) 2024-2026 ZUY Studio (YYTZ) and the USF Community
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+------------------------------------------------------------------------
+署名要求 / Attribution
+
+本项目的前端代码由 ZUY Studio（YYTZ）编写，内容与资源由 USF 社区共同维护。
+
+任何部署、修改或再分发，必须保留以下署名或同义表述，不得删除、替换或淡化：
+
+    2021-2026 © ZUY Studio 及 USF开发团队 保留所有权利。
+
+仅当取得 ZUY Studio 的书面同意时，方可移除或修改上述署名。
+
+SPDX-License-Identifier: AGPL-3.0-or-later

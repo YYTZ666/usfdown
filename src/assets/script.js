@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2024-2026 ZUY Studio (YYTZ) and the USF Community
+
 document.addEventListener('astro:page-load', () => {
     const fileList = document.getElementById('file-list');
     const searchInput = document.getElementById('search-input');
